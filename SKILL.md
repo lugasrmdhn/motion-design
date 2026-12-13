@@ -14,6 +14,13 @@ metadata:
 
 # Motion Design Skill
 
+## House adaptation — how lugas works
+
+- **Bang Motion is stopped permanently (lugas, 7 Dec 2026)** — never use it as a style, reference or skill for lugas's channels or client work, in any form.
+- House production rules win: for lugas's channels the channel rule files (PRODUCTION_RULES.md, YOUTUBE_RULES.md, FORMAT.md in each project folder) govern motion, cuts and text treatment; this skill supplies technique only where the house rules are silent.
+- Verify motion on the FINAL rendered file (frames/contact sheet actually viewed) before reporting done — a render log is not evidence the motion looks right.
+- Report briefly in casual Indonesian.
+
 ## When to Apply
 
 Use this skill when:
